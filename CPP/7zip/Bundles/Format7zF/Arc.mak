@@ -90,6 +90,7 @@ AR_OBJS = \
   $O\PeHandler.obj \
   $O\PpmdHandler.obj \
   $O\QcowHandler.obj \
+  $O\RanHandler.obj \
   $O\RpmHandler.obj \
   $O\SparseHandler.obj \
   $O\SplitHandler.obj \

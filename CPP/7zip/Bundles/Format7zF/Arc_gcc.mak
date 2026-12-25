@@ -127,6 +127,7 @@ AR_OBJS = \
   $O/PeHandler.o \
   $O/PpmdHandler.o \
   $O/QcowHandler.o \
+  $O/RanHandler.o \
   $O/RpmHandler.o \
   $O/SparseHandler.o \
   $O/SplitHandler.o \
